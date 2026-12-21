@@ -19,7 +19,6 @@ app.get('/user', (req, res) => {
   });
 });
 
-// FIXED: Using a safe math library instead of eval()
 app.get('/calculate', (req, res) => {
   const expression = req.query.math;
   try {
